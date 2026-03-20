@@ -91,7 +91,14 @@
           "fspath": "/Users/kawaz/.moon/lib/core/prelude"
         }
       ],
-      "artifact": "/Users/kawaz/.local/share/repos/github.com/kawaz/unicodegrapheme-deprecated.mbt/main/_build/wasm-gc/release/check/.mooncakes/kawaz/grapheme/grapheme.mi"
+      "artifact": "/Users/kawaz/.local/share/repos/github.com/kawaz/unicodegrapheme-deprecated.mbt/main/_build/wasm-gc/debug/check/.mooncakes/kawaz/grapheme/grapheme.mi",
+      "supported-targets": [
+        "Wasm",
+        "WasmGC",
+        "Js",
+        "Native",
+        "LLVM"
+      ]
     },
     {
       "is-main": false,
@@ -143,13 +150,20 @@
           "fspath": "/Users/kawaz/.moon/lib/core/prelude"
         }
       ],
-      "artifact": "/Users/kawaz/.local/share/repos/github.com/kawaz/unicodegrapheme-deprecated.mbt/main/_build/wasm-gc/release/check/unicodegrapheme.mi"
+      "artifact": "/Users/kawaz/.local/share/repos/github.com/kawaz/unicodegrapheme-deprecated.mbt/main/_build/wasm-gc/debug/check/unicodegrapheme.mi",
+      "supported-targets": [
+        "Wasm",
+        "WasmGC",
+        "Js",
+        "Native",
+        "LLVM"
+      ]
     }
   ],
   "deps": [
     "kawaz/grapheme"
   ],
   "backend": "wasm-gc",
-  "opt_level": "release",
+  "opt_level": "debug",
   "source": "src"
 }

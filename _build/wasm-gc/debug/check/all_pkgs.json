@@ -3,12 +3,12 @@
     {
       "root": "kawaz/grapheme",
       "rel": "",
-      "artifact": "/Users/kawaz/.local/share/repos/github.com/kawaz/unicodegrapheme-deprecated.mbt/main/_build/wasm-gc/release/check/.mooncakes/kawaz/grapheme/grapheme.mi"
+      "artifact": "/Users/kawaz/.local/share/repos/github.com/kawaz/unicodegrapheme-deprecated.mbt/main/_build/wasm-gc/debug/check/.mooncakes/kawaz/grapheme/grapheme.mi"
     },
     {
       "root": "kawaz/unicodegrapheme",
       "rel": "",
-      "artifact": "/Users/kawaz/.local/share/repos/github.com/kawaz/unicodegrapheme-deprecated.mbt/main/_build/wasm-gc/release/check/unicodegrapheme.mi"
+      "artifact": "/Users/kawaz/.local/share/repos/github.com/kawaz/unicodegrapheme-deprecated.mbt/main/_build/wasm-gc/debug/check/unicodegrapheme.mi"
     },
     {
       "root": "moonbitlang/core",
@@ -59,6 +59,21 @@
       "root": "moonbitlang/core",
       "rel": "bytes",
       "artifact": "/Users/kawaz/.moon/lib/core/_build/wasm-gc/release/bundle/bytes/bytes.mi"
+    },
+    {
+      "root": "moonbitlang/core",
+      "rel": "bytes/internal/regex_engine",
+      "artifact": "/Users/kawaz/.moon/lib/core/_build/wasm-gc/release/bundle/bytes/internal/regex_engine/regex_engine.mi"
+    },
+    {
+      "root": "moonbitlang/core",
+      "rel": "bytes/internal/regex_engine/ast",
+      "artifact": "/Users/kawaz/.moon/lib/core/_build/wasm-gc/release/bundle/bytes/internal/regex_engine/ast/ast.mi"
+    },
+    {
+      "root": "moonbitlang/core",
+      "rel": "bytes/internal/regex_engine/symbol_map",
+      "artifact": "/Users/kawaz/.moon/lib/core/_build/wasm-gc/release/bundle/bytes/internal/regex_engine/symbol_map/symbol_map.mi"
     },
     {
       "root": "moonbitlang/core",
@@ -177,6 +192,11 @@
     },
     {
       "root": "moonbitlang/core",
+      "rel": "immut/vector",
+      "artifact": "/Users/kawaz/.moon/lib/core/_build/wasm-gc/release/bundle/immut/vector/vector.mi"
+    },
+    {
+      "root": "moonbitlang/core",
       "rel": "int",
       "artifact": "/Users/kawaz/.moon/lib/core/_build/wasm-gc/release/bundle/int/int.mi"
     },
@@ -189,16 +209,6 @@
       "root": "moonbitlang/core",
       "rel": "int64",
       "artifact": "/Users/kawaz/.moon/lib/core/_build/wasm-gc/release/bundle/int64/int64.mi"
-    },
-    {
-      "root": "moonbitlang/core",
-      "rel": "internal/regex_engine",
-      "artifact": "/Users/kawaz/.moon/lib/core/_build/wasm-gc/release/bundle/internal/regex_engine/regex_engine.mi"
-    },
-    {
-      "root": "moonbitlang/core",
-      "rel": "internal/regex_engine/ast",
-      "artifact": "/Users/kawaz/.moon/lib/core/_build/wasm-gc/release/bundle/internal/regex_engine/ast/ast.mi"
     },
     {
       "root": "moonbitlang/core",
@@ -217,13 +227,8 @@
     },
     {
       "root": "moonbitlang/core",
-      "rel": "internal/regex_engine/symbol_map",
-      "artifact": "/Users/kawaz/.moon/lib/core/_build/wasm-gc/release/bundle/internal/regex_engine/symbol_map/symbol_map.mi"
-    },
-    {
-      "root": "moonbitlang/core",
-      "rel": "internal/regex_parser",
-      "artifact": "/Users/kawaz/.moon/lib/core/_build/wasm-gc/release/bundle/internal/regex_parser/regex_parser.mi"
+      "rel": "internal/strconv",
+      "artifact": "/Users/kawaz/.moon/lib/core/_build/wasm-gc/release/bundle/internal/strconv/strconv.mi"
     },
     {
       "root": "moonbitlang/core",
@@ -314,6 +319,26 @@
       "root": "moonbitlang/core",
       "rel": "string",
       "artifact": "/Users/kawaz/.moon/lib/core/_build/wasm-gc/release/bundle/string/string.mi"
+    },
+    {
+      "root": "moonbitlang/core",
+      "rel": "string/internal/regex_engine",
+      "artifact": "/Users/kawaz/.moon/lib/core/_build/wasm-gc/release/bundle/string/internal/regex_engine/regex_engine.mi"
+    },
+    {
+      "root": "moonbitlang/core",
+      "rel": "string/internal/regex_engine/ast",
+      "artifact": "/Users/kawaz/.moon/lib/core/_build/wasm-gc/release/bundle/string/internal/regex_engine/ast/ast.mi"
+    },
+    {
+      "root": "moonbitlang/core",
+      "rel": "string/internal/regex_engine/symbol_map",
+      "artifact": "/Users/kawaz/.moon/lib/core/_build/wasm-gc/release/bundle/string/internal/regex_engine/symbol_map/symbol_map.mi"
+    },
+    {
+      "root": "moonbitlang/core",
+      "rel": "string/internal/regex_parser",
+      "artifact": "/Users/kawaz/.moon/lib/core/_build/wasm-gc/release/bundle/string/internal/regex_parser/regex_parser.mi"
     },
     {
       "root": "moonbitlang/core",
