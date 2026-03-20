@@ -1,0 +1,13 @@
+{
+  "name": "kawaz/unicodegrapheme",
+  "version": "0.9.0",
+  "source": "src",
+  "readme": "README.md",
+  "repository": "https://github.com/kawaz/unicodegrapheme-deprecated.mbt",
+  "license": "MIT",
+  "keywords": ["unicode", "grapheme", "segmentation", "deprecated"],
+  "description": "DEPRECATED: Use kawaz/grapheme instead. This package re-exports kawaz/grapheme for backwards compatibility.",
+  "deps": {
+    "kawaz/grapheme": "0.9.0"
+  }
+}
